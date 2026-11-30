@@ -18,7 +18,7 @@
     'sheriff-court': VOICEOVER_ROOT + '10 Sherriff Court.mp3',
     'abbey-close': VOICEOVER_ROOT + '11 Abbey Close.mp3',
     'castle-jail': VOICEOVER_ROOT + '12 Castle Jail.mp3',
-    'library': LEGACY_AUDIO_ROOT + 'Public Library.mp3',
+    'library': VOICEOVER_ROOT + '13 Public Library.mp3',
     'prince-charlies-house': VOICEOVER_ROOT + "14 Prince Charlie's House.mp3",
     'exchange-street': VOICEOVER_ROOT + '15 Exchange Street.mp3',
     'high-street': VOICEOVER_ROOT + '16 High Street.mp3',

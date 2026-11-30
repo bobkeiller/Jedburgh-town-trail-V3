@@ -242,7 +242,7 @@ const jedburghTrail = {
     {id:'library', name:"Library", lat:55.47723307199863, lng:-2.5560620427131657, radius:15, image:'../Jedburgh_Town_Trail_Assets/improved_photographs/public_library4.png', content:[
       '# The Andrew Carnegie libraries in Jedburgh',
       'Libraries plural? That’s correct, there were two free libraries founded in Jedburgh by the great man Andrew Carnegie!',
-      'Carnegie was born in Dunfermline in 1935 and emigrated to Pittsburgh, USA aged 12. Despite no full formal education, he found that learning in libraries was the key to self-education and career advancement.',
+      'Carnegie was born in Dunfermline in 1835 and emigrated to Pittsburgh, USA aged 12. Despite no full formal education, he found that learning in libraries was the key to self-education and career advancement.',
       'The young Carnegie was a voracious reader who took advantage of an Allegheny man who opened his library to local working boys - a rare opportunity then when libraries were not free.',
       'Carnegie began his working life, age 13, as a bobbin boy in a cotton mill. He ended it as owner of The Carnegie Steel Company which he sold for $480million in 1901. He believed: “A man who dies this rich, dies disgraced”.',
       'He often recalled how access to books had been a major factor in his success so in the 1880s started his philanthropic campaign. In retirement, he set about giving away his vast fortune and paid for the creation of some 2,500 libraries as well as schools, colleges, non-profit organisations in the USA, UK and worldwide.',
